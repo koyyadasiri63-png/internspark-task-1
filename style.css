@@ -1,0 +1,33 @@
+.bg-grad{
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(900px 600px at 90% -10%, rgba(255, 182, 193, 0.28), transparent 60%),
+    radial-gradient(700px 500px at -10% 90%, rgba(173, 216, 230, 0.28), transparent 60%);
+  z-index: -3;
+}
+
+.blob{
+  position: fixed;
+  filter: blur(60px);
+  z-index: -2;
+  opacity: 0.6;
+  animation: float 18s ease-in-out infinite;
+}
+
+.blob-1{
+  width: 280px;
+  height: 280px;
+  left: -60px;
+  top: 20%;
+  background: linear-gradient(135deg, #ffb6c1, #ffd1dc);
+}
+
+.blob-2{
+  width: 320px;
+  height: 320px;
+  right: -60px;
+  top: 60%;
+  background: linear-gradient(135deg, #bde0fe, #caffbf);
+  animation-delay: -6s;
+}
